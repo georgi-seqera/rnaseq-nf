@@ -72,8 +72,11 @@ output {
             path 'samples.csv'
             header true
         }
+        label 'my-custom-label'
     }
 
     multiqc_report {
+        label 'qc'
+        label 'summary'
     }
 }
