@@ -78,5 +78,6 @@ output {
     multiqc_report {
         label 'qc'
         label 'summary'
+        label 'seqera'
     }
 }
