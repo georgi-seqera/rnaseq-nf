@@ -30,6 +30,7 @@ workflow {
       transcriptome: ${params.transcriptome}
       reads        : ${params.reads}
       outdir       : ${workflow.outputDir}
+      test-xml     : <some-test-value-here>
     """.stripIndent()
 
     read_pairs_ch = channel.fromPath(params.reads)
