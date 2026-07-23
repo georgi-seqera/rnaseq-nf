@@ -11,6 +11,10 @@ process FASTQC {
 
     script:
     """
+    echo "Sender: LSF System <lsfadmin@lsfhost>"                                                                                                                                
+    echo "Job <nf-reproLog_(1)> was submitted from host <lsfhost> by user <seqera> in cluster <mycluster>"                                                                      
+    echo "before <angle> after"                                                                                                                                                 
+    echo "PLAIN line with no brackets renders fine"    
     fastqc.sh "${id}" "${fastq_1} ${fastq_2}"
     """
 }
