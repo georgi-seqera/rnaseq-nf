@@ -74,6 +74,7 @@ output {
             header true
         }
         label 'my-custom-label'
+        label 'seqera'
     }
 
     multiqc_report {
